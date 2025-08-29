@@ -1,0 +1,1 @@
+This checkpoints is for storage_space_used
